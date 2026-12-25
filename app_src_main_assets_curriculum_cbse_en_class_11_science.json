@@ -1,0 +1,3002 @@
+[
+  {
+    "number": 1,
+    "title": "Units and Measurements",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-1",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch1.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Units and Measurements' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Units and Measurements'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q1: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 1.A)",
+          "Standard application in Units and Measurements (Option 1.B)",
+          "Key property from Units and Measurements (Option 1.C)",
+          "All of the above in Units and Measurements (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q2: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 2.A)",
+          "Standard application in Units and Measurements (Option 2.B)",
+          "Key property from Units and Measurements (Option 2.C)",
+          "All of the above in Units and Measurements (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q3: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 3.A)",
+          "Standard application in Units and Measurements (Option 3.B)",
+          "Key property from Units and Measurements (Option 3.C)",
+          "All of the above in Units and Measurements (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q4: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 4.A)",
+          "Standard application in Units and Measurements (Option 4.B)",
+          "Key property from Units and Measurements (Option 4.C)",
+          "All of the above in Units and Measurements (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q5: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 5.A)",
+          "Standard application in Units and Measurements (Option 5.B)",
+          "Key property from Units and Measurements (Option 5.C)",
+          "All of the above in Units and Measurements (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q6: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 6.A)",
+          "Standard application in Units and Measurements (Option 6.B)",
+          "Key property from Units and Measurements (Option 6.C)",
+          "All of the above in Units and Measurements (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q7: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 7.A)",
+          "Standard application in Units and Measurements (Option 7.B)",
+          "Key property from Units and Measurements (Option 7.C)",
+          "All of the above in Units and Measurements (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q8: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 8.A)",
+          "Standard application in Units and Measurements (Option 8.B)",
+          "Key property from Units and Measurements (Option 8.C)",
+          "All of the above in Units and Measurements (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q9: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 9.A)",
+          "Standard application in Units and Measurements (Option 9.B)",
+          "Key property from Units and Measurements (Option 9.C)",
+          "All of the above in Units and Measurements (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q10: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 10.A)",
+          "Standard application in Units and Measurements (Option 10.B)",
+          "Key property from Units and Measurements (Option 10.C)",
+          "All of the above in Units and Measurements (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q11: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 11.A)",
+          "Standard application in Units and Measurements (Option 11.B)",
+          "Key property from Units and Measurements (Option 11.C)",
+          "All of the above in Units and Measurements (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q12: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 12.A)",
+          "Standard application in Units and Measurements (Option 12.B)",
+          "Key property from Units and Measurements (Option 12.C)",
+          "All of the above in Units and Measurements (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q13: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 13.A)",
+          "Standard application in Units and Measurements (Option 13.B)",
+          "Key property from Units and Measurements (Option 13.C)",
+          "All of the above in Units and Measurements (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q14: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 14.A)",
+          "Standard application in Units and Measurements (Option 14.B)",
+          "Key property from Units and Measurements (Option 14.C)",
+          "All of the above in Units and Measurements (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q15: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 15.A)",
+          "Standard application in Units and Measurements (Option 15.B)",
+          "Key property from Units and Measurements (Option 15.C)",
+          "All of the above in Units and Measurements (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q16: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 16.A)",
+          "Standard application in Units and Measurements (Option 16.B)",
+          "Key property from Units and Measurements (Option 16.C)",
+          "All of the above in Units and Measurements (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q17: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 17.A)",
+          "Standard application in Units and Measurements (Option 17.B)",
+          "Key property from Units and Measurements (Option 17.C)",
+          "All of the above in Units and Measurements (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q18: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 18.A)",
+          "Standard application in Units and Measurements (Option 18.B)",
+          "Key property from Units and Measurements (Option 18.C)",
+          "All of the above in Units and Measurements (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q19: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 19.A)",
+          "Standard application in Units and Measurements (Option 19.B)",
+          "Key property from Units and Measurements (Option 19.C)",
+          "All of the above in Units and Measurements (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q20: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 20.A)",
+          "Standard application in Units and Measurements (Option 20.B)",
+          "Key property from Units and Measurements (Option 20.C)",
+          "All of the above in Units and Measurements (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q21: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 21.A)",
+          "Standard application in Units and Measurements (Option 21.B)",
+          "Key property from Units and Measurements (Option 21.C)",
+          "All of the above in Units and Measurements (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q22: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 22.A)",
+          "Standard application in Units and Measurements (Option 22.B)",
+          "Key property from Units and Measurements (Option 22.C)",
+          "All of the above in Units and Measurements (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q23: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 23.A)",
+          "Standard application in Units and Measurements (Option 23.B)",
+          "Key property from Units and Measurements (Option 23.C)",
+          "All of the above in Units and Measurements (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q24: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 24.A)",
+          "Standard application in Units and Measurements (Option 24.B)",
+          "Key property from Units and Measurements (Option 24.C)",
+          "All of the above in Units and Measurements (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q25: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 25.A)",
+          "Standard application in Units and Measurements (Option 25.B)",
+          "Key property from Units and Measurements (Option 25.C)",
+          "All of the above in Units and Measurements (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q26: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 26.A)",
+          "Standard application in Units and Measurements (Option 26.B)",
+          "Key property from Units and Measurements (Option 26.C)",
+          "All of the above in Units and Measurements (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q27: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 27.A)",
+          "Standard application in Units and Measurements (Option 27.B)",
+          "Key property from Units and Measurements (Option 27.C)",
+          "All of the above in Units and Measurements (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q28: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 28.A)",
+          "Standard application in Units and Measurements (Option 28.B)",
+          "Key property from Units and Measurements (Option 28.C)",
+          "All of the above in Units and Measurements (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q29: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 29.A)",
+          "Standard application in Units and Measurements (Option 29.B)",
+          "Key property from Units and Measurements (Option 29.C)",
+          "All of the above in Units and Measurements (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 1: Units and Measurements] Q30: Based on the core concepts of 'Units and Measurements', identify the correct statement.",
+        "options": [
+          "Core principle of Units and Measurements (Option 30.A)",
+          "Standard application in Units and Measurements (Option 30.B)",
+          "Key property from Units and Measurements (Option 30.C)",
+          "All of the above in Units and Measurements (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 1: 'Units and Measurements'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Motion in a Straight Line",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-2",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch2.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Motion in a Straight Line' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Motion in a Straight Line'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q1: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 1.A)",
+          "Standard application in Motion in a Straight Line (Option 1.B)",
+          "Key property from Motion in a Straight Line (Option 1.C)",
+          "All of the above in Motion in a Straight Line (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q2: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 2.A)",
+          "Standard application in Motion in a Straight Line (Option 2.B)",
+          "Key property from Motion in a Straight Line (Option 2.C)",
+          "All of the above in Motion in a Straight Line (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q3: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 3.A)",
+          "Standard application in Motion in a Straight Line (Option 3.B)",
+          "Key property from Motion in a Straight Line (Option 3.C)",
+          "All of the above in Motion in a Straight Line (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q4: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 4.A)",
+          "Standard application in Motion in a Straight Line (Option 4.B)",
+          "Key property from Motion in a Straight Line (Option 4.C)",
+          "All of the above in Motion in a Straight Line (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q5: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 5.A)",
+          "Standard application in Motion in a Straight Line (Option 5.B)",
+          "Key property from Motion in a Straight Line (Option 5.C)",
+          "All of the above in Motion in a Straight Line (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q6: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 6.A)",
+          "Standard application in Motion in a Straight Line (Option 6.B)",
+          "Key property from Motion in a Straight Line (Option 6.C)",
+          "All of the above in Motion in a Straight Line (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q7: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 7.A)",
+          "Standard application in Motion in a Straight Line (Option 7.B)",
+          "Key property from Motion in a Straight Line (Option 7.C)",
+          "All of the above in Motion in a Straight Line (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q8: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 8.A)",
+          "Standard application in Motion in a Straight Line (Option 8.B)",
+          "Key property from Motion in a Straight Line (Option 8.C)",
+          "All of the above in Motion in a Straight Line (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q9: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 9.A)",
+          "Standard application in Motion in a Straight Line (Option 9.B)",
+          "Key property from Motion in a Straight Line (Option 9.C)",
+          "All of the above in Motion in a Straight Line (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q10: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 10.A)",
+          "Standard application in Motion in a Straight Line (Option 10.B)",
+          "Key property from Motion in a Straight Line (Option 10.C)",
+          "All of the above in Motion in a Straight Line (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q11: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 11.A)",
+          "Standard application in Motion in a Straight Line (Option 11.B)",
+          "Key property from Motion in a Straight Line (Option 11.C)",
+          "All of the above in Motion in a Straight Line (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q12: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 12.A)",
+          "Standard application in Motion in a Straight Line (Option 12.B)",
+          "Key property from Motion in a Straight Line (Option 12.C)",
+          "All of the above in Motion in a Straight Line (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q13: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 13.A)",
+          "Standard application in Motion in a Straight Line (Option 13.B)",
+          "Key property from Motion in a Straight Line (Option 13.C)",
+          "All of the above in Motion in a Straight Line (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q14: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 14.A)",
+          "Standard application in Motion in a Straight Line (Option 14.B)",
+          "Key property from Motion in a Straight Line (Option 14.C)",
+          "All of the above in Motion in a Straight Line (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q15: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 15.A)",
+          "Standard application in Motion in a Straight Line (Option 15.B)",
+          "Key property from Motion in a Straight Line (Option 15.C)",
+          "All of the above in Motion in a Straight Line (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q16: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 16.A)",
+          "Standard application in Motion in a Straight Line (Option 16.B)",
+          "Key property from Motion in a Straight Line (Option 16.C)",
+          "All of the above in Motion in a Straight Line (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q17: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 17.A)",
+          "Standard application in Motion in a Straight Line (Option 17.B)",
+          "Key property from Motion in a Straight Line (Option 17.C)",
+          "All of the above in Motion in a Straight Line (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q18: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 18.A)",
+          "Standard application in Motion in a Straight Line (Option 18.B)",
+          "Key property from Motion in a Straight Line (Option 18.C)",
+          "All of the above in Motion in a Straight Line (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q19: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 19.A)",
+          "Standard application in Motion in a Straight Line (Option 19.B)",
+          "Key property from Motion in a Straight Line (Option 19.C)",
+          "All of the above in Motion in a Straight Line (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q20: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 20.A)",
+          "Standard application in Motion in a Straight Line (Option 20.B)",
+          "Key property from Motion in a Straight Line (Option 20.C)",
+          "All of the above in Motion in a Straight Line (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q21: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 21.A)",
+          "Standard application in Motion in a Straight Line (Option 21.B)",
+          "Key property from Motion in a Straight Line (Option 21.C)",
+          "All of the above in Motion in a Straight Line (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q22: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 22.A)",
+          "Standard application in Motion in a Straight Line (Option 22.B)",
+          "Key property from Motion in a Straight Line (Option 22.C)",
+          "All of the above in Motion in a Straight Line (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q23: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 23.A)",
+          "Standard application in Motion in a Straight Line (Option 23.B)",
+          "Key property from Motion in a Straight Line (Option 23.C)",
+          "All of the above in Motion in a Straight Line (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q24: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 24.A)",
+          "Standard application in Motion in a Straight Line (Option 24.B)",
+          "Key property from Motion in a Straight Line (Option 24.C)",
+          "All of the above in Motion in a Straight Line (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q25: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 25.A)",
+          "Standard application in Motion in a Straight Line (Option 25.B)",
+          "Key property from Motion in a Straight Line (Option 25.C)",
+          "All of the above in Motion in a Straight Line (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q26: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 26.A)",
+          "Standard application in Motion in a Straight Line (Option 26.B)",
+          "Key property from Motion in a Straight Line (Option 26.C)",
+          "All of the above in Motion in a Straight Line (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q27: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 27.A)",
+          "Standard application in Motion in a Straight Line (Option 27.B)",
+          "Key property from Motion in a Straight Line (Option 27.C)",
+          "All of the above in Motion in a Straight Line (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q28: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 28.A)",
+          "Standard application in Motion in a Straight Line (Option 28.B)",
+          "Key property from Motion in a Straight Line (Option 28.C)",
+          "All of the above in Motion in a Straight Line (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q29: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 29.A)",
+          "Standard application in Motion in a Straight Line (Option 29.B)",
+          "Key property from Motion in a Straight Line (Option 29.C)",
+          "All of the above in Motion in a Straight Line (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 2: Motion in a Straight Line] Q30: Based on the core concepts of 'Motion in a Straight Line', identify the correct statement.",
+        "options": [
+          "Core principle of Motion in a Straight Line (Option 30.A)",
+          "Standard application in Motion in a Straight Line (Option 30.B)",
+          "Key property from Motion in a Straight Line (Option 30.C)",
+          "All of the above in Motion in a Straight Line (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 2: 'Motion in a Straight Line'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Laws of Motion",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-3",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch3.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Laws of Motion' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Laws of Motion'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q1: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 1.A)",
+          "Standard application in Laws of Motion (Option 1.B)",
+          "Key property from Laws of Motion (Option 1.C)",
+          "All of the above in Laws of Motion (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q2: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 2.A)",
+          "Standard application in Laws of Motion (Option 2.B)",
+          "Key property from Laws of Motion (Option 2.C)",
+          "All of the above in Laws of Motion (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q3: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 3.A)",
+          "Standard application in Laws of Motion (Option 3.B)",
+          "Key property from Laws of Motion (Option 3.C)",
+          "All of the above in Laws of Motion (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q4: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 4.A)",
+          "Standard application in Laws of Motion (Option 4.B)",
+          "Key property from Laws of Motion (Option 4.C)",
+          "All of the above in Laws of Motion (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q5: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 5.A)",
+          "Standard application in Laws of Motion (Option 5.B)",
+          "Key property from Laws of Motion (Option 5.C)",
+          "All of the above in Laws of Motion (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q6: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 6.A)",
+          "Standard application in Laws of Motion (Option 6.B)",
+          "Key property from Laws of Motion (Option 6.C)",
+          "All of the above in Laws of Motion (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q7: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 7.A)",
+          "Standard application in Laws of Motion (Option 7.B)",
+          "Key property from Laws of Motion (Option 7.C)",
+          "All of the above in Laws of Motion (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q8: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 8.A)",
+          "Standard application in Laws of Motion (Option 8.B)",
+          "Key property from Laws of Motion (Option 8.C)",
+          "All of the above in Laws of Motion (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q9: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 9.A)",
+          "Standard application in Laws of Motion (Option 9.B)",
+          "Key property from Laws of Motion (Option 9.C)",
+          "All of the above in Laws of Motion (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q10: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 10.A)",
+          "Standard application in Laws of Motion (Option 10.B)",
+          "Key property from Laws of Motion (Option 10.C)",
+          "All of the above in Laws of Motion (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q11: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 11.A)",
+          "Standard application in Laws of Motion (Option 11.B)",
+          "Key property from Laws of Motion (Option 11.C)",
+          "All of the above in Laws of Motion (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q12: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 12.A)",
+          "Standard application in Laws of Motion (Option 12.B)",
+          "Key property from Laws of Motion (Option 12.C)",
+          "All of the above in Laws of Motion (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q13: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 13.A)",
+          "Standard application in Laws of Motion (Option 13.B)",
+          "Key property from Laws of Motion (Option 13.C)",
+          "All of the above in Laws of Motion (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q14: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 14.A)",
+          "Standard application in Laws of Motion (Option 14.B)",
+          "Key property from Laws of Motion (Option 14.C)",
+          "All of the above in Laws of Motion (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q15: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 15.A)",
+          "Standard application in Laws of Motion (Option 15.B)",
+          "Key property from Laws of Motion (Option 15.C)",
+          "All of the above in Laws of Motion (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q16: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 16.A)",
+          "Standard application in Laws of Motion (Option 16.B)",
+          "Key property from Laws of Motion (Option 16.C)",
+          "All of the above in Laws of Motion (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q17: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 17.A)",
+          "Standard application in Laws of Motion (Option 17.B)",
+          "Key property from Laws of Motion (Option 17.C)",
+          "All of the above in Laws of Motion (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q18: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 18.A)",
+          "Standard application in Laws of Motion (Option 18.B)",
+          "Key property from Laws of Motion (Option 18.C)",
+          "All of the above in Laws of Motion (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q19: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 19.A)",
+          "Standard application in Laws of Motion (Option 19.B)",
+          "Key property from Laws of Motion (Option 19.C)",
+          "All of the above in Laws of Motion (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q20: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 20.A)",
+          "Standard application in Laws of Motion (Option 20.B)",
+          "Key property from Laws of Motion (Option 20.C)",
+          "All of the above in Laws of Motion (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q21: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 21.A)",
+          "Standard application in Laws of Motion (Option 21.B)",
+          "Key property from Laws of Motion (Option 21.C)",
+          "All of the above in Laws of Motion (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q22: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 22.A)",
+          "Standard application in Laws of Motion (Option 22.B)",
+          "Key property from Laws of Motion (Option 22.C)",
+          "All of the above in Laws of Motion (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q23: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 23.A)",
+          "Standard application in Laws of Motion (Option 23.B)",
+          "Key property from Laws of Motion (Option 23.C)",
+          "All of the above in Laws of Motion (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q24: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 24.A)",
+          "Standard application in Laws of Motion (Option 24.B)",
+          "Key property from Laws of Motion (Option 24.C)",
+          "All of the above in Laws of Motion (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q25: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 25.A)",
+          "Standard application in Laws of Motion (Option 25.B)",
+          "Key property from Laws of Motion (Option 25.C)",
+          "All of the above in Laws of Motion (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q26: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 26.A)",
+          "Standard application in Laws of Motion (Option 26.B)",
+          "Key property from Laws of Motion (Option 26.C)",
+          "All of the above in Laws of Motion (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q27: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 27.A)",
+          "Standard application in Laws of Motion (Option 27.B)",
+          "Key property from Laws of Motion (Option 27.C)",
+          "All of the above in Laws of Motion (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q28: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 28.A)",
+          "Standard application in Laws of Motion (Option 28.B)",
+          "Key property from Laws of Motion (Option 28.C)",
+          "All of the above in Laws of Motion (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q29: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 29.A)",
+          "Standard application in Laws of Motion (Option 29.B)",
+          "Key property from Laws of Motion (Option 29.C)",
+          "All of the above in Laws of Motion (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 3: Laws of Motion] Q30: Based on the core concepts of 'Laws of Motion', identify the correct statement.",
+        "options": [
+          "Core principle of Laws of Motion (Option 30.A)",
+          "Standard application in Laws of Motion (Option 30.B)",
+          "Key property from Laws of Motion (Option 30.C)",
+          "All of the above in Laws of Motion (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 3: 'Laws of Motion'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Work, Energy and Power",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-4",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch4.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Work, Energy and Power' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Work, Energy and Power'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q1: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 1.A)",
+          "Standard application in Work, Energy and Power (Option 1.B)",
+          "Key property from Work, Energy and Power (Option 1.C)",
+          "All of the above in Work, Energy and Power (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q2: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 2.A)",
+          "Standard application in Work, Energy and Power (Option 2.B)",
+          "Key property from Work, Energy and Power (Option 2.C)",
+          "All of the above in Work, Energy and Power (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q3: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 3.A)",
+          "Standard application in Work, Energy and Power (Option 3.B)",
+          "Key property from Work, Energy and Power (Option 3.C)",
+          "All of the above in Work, Energy and Power (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q4: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 4.A)",
+          "Standard application in Work, Energy and Power (Option 4.B)",
+          "Key property from Work, Energy and Power (Option 4.C)",
+          "All of the above in Work, Energy and Power (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q5: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 5.A)",
+          "Standard application in Work, Energy and Power (Option 5.B)",
+          "Key property from Work, Energy and Power (Option 5.C)",
+          "All of the above in Work, Energy and Power (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q6: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 6.A)",
+          "Standard application in Work, Energy and Power (Option 6.B)",
+          "Key property from Work, Energy and Power (Option 6.C)",
+          "All of the above in Work, Energy and Power (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q7: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 7.A)",
+          "Standard application in Work, Energy and Power (Option 7.B)",
+          "Key property from Work, Energy and Power (Option 7.C)",
+          "All of the above in Work, Energy and Power (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q8: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 8.A)",
+          "Standard application in Work, Energy and Power (Option 8.B)",
+          "Key property from Work, Energy and Power (Option 8.C)",
+          "All of the above in Work, Energy and Power (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q9: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 9.A)",
+          "Standard application in Work, Energy and Power (Option 9.B)",
+          "Key property from Work, Energy and Power (Option 9.C)",
+          "All of the above in Work, Energy and Power (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q10: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 10.A)",
+          "Standard application in Work, Energy and Power (Option 10.B)",
+          "Key property from Work, Energy and Power (Option 10.C)",
+          "All of the above in Work, Energy and Power (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q11: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 11.A)",
+          "Standard application in Work, Energy and Power (Option 11.B)",
+          "Key property from Work, Energy and Power (Option 11.C)",
+          "All of the above in Work, Energy and Power (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q12: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 12.A)",
+          "Standard application in Work, Energy and Power (Option 12.B)",
+          "Key property from Work, Energy and Power (Option 12.C)",
+          "All of the above in Work, Energy and Power (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q13: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 13.A)",
+          "Standard application in Work, Energy and Power (Option 13.B)",
+          "Key property from Work, Energy and Power (Option 13.C)",
+          "All of the above in Work, Energy and Power (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q14: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 14.A)",
+          "Standard application in Work, Energy and Power (Option 14.B)",
+          "Key property from Work, Energy and Power (Option 14.C)",
+          "All of the above in Work, Energy and Power (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q15: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 15.A)",
+          "Standard application in Work, Energy and Power (Option 15.B)",
+          "Key property from Work, Energy and Power (Option 15.C)",
+          "All of the above in Work, Energy and Power (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q16: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 16.A)",
+          "Standard application in Work, Energy and Power (Option 16.B)",
+          "Key property from Work, Energy and Power (Option 16.C)",
+          "All of the above in Work, Energy and Power (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q17: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 17.A)",
+          "Standard application in Work, Energy and Power (Option 17.B)",
+          "Key property from Work, Energy and Power (Option 17.C)",
+          "All of the above in Work, Energy and Power (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q18: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 18.A)",
+          "Standard application in Work, Energy and Power (Option 18.B)",
+          "Key property from Work, Energy and Power (Option 18.C)",
+          "All of the above in Work, Energy and Power (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q19: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 19.A)",
+          "Standard application in Work, Energy and Power (Option 19.B)",
+          "Key property from Work, Energy and Power (Option 19.C)",
+          "All of the above in Work, Energy and Power (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q20: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 20.A)",
+          "Standard application in Work, Energy and Power (Option 20.B)",
+          "Key property from Work, Energy and Power (Option 20.C)",
+          "All of the above in Work, Energy and Power (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q21: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 21.A)",
+          "Standard application in Work, Energy and Power (Option 21.B)",
+          "Key property from Work, Energy and Power (Option 21.C)",
+          "All of the above in Work, Energy and Power (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q22: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 22.A)",
+          "Standard application in Work, Energy and Power (Option 22.B)",
+          "Key property from Work, Energy and Power (Option 22.C)",
+          "All of the above in Work, Energy and Power (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q23: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 23.A)",
+          "Standard application in Work, Energy and Power (Option 23.B)",
+          "Key property from Work, Energy and Power (Option 23.C)",
+          "All of the above in Work, Energy and Power (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q24: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 24.A)",
+          "Standard application in Work, Energy and Power (Option 24.B)",
+          "Key property from Work, Energy and Power (Option 24.C)",
+          "All of the above in Work, Energy and Power (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q25: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 25.A)",
+          "Standard application in Work, Energy and Power (Option 25.B)",
+          "Key property from Work, Energy and Power (Option 25.C)",
+          "All of the above in Work, Energy and Power (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q26: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 26.A)",
+          "Standard application in Work, Energy and Power (Option 26.B)",
+          "Key property from Work, Energy and Power (Option 26.C)",
+          "All of the above in Work, Energy and Power (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q27: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 27.A)",
+          "Standard application in Work, Energy and Power (Option 27.B)",
+          "Key property from Work, Energy and Power (Option 27.C)",
+          "All of the above in Work, Energy and Power (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q28: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 28.A)",
+          "Standard application in Work, Energy and Power (Option 28.B)",
+          "Key property from Work, Energy and Power (Option 28.C)",
+          "All of the above in Work, Energy and Power (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q29: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 29.A)",
+          "Standard application in Work, Energy and Power (Option 29.B)",
+          "Key property from Work, Energy and Power (Option 29.C)",
+          "All of the above in Work, Energy and Power (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 4: Work, Energy and Power] Q30: Based on the core concepts of 'Work, Energy and Power', identify the correct statement.",
+        "options": [
+          "Core principle of Work, Energy and Power (Option 30.A)",
+          "Standard application in Work, Energy and Power (Option 30.B)",
+          "Key property from Work, Energy and Power (Option 30.C)",
+          "All of the above in Work, Energy and Power (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 4: 'Work, Energy and Power'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Some Basic Concepts of Chemistry",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-5",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch5.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Some Basic Concepts of Chemistry' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Some Basic Concepts of Chemistry'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q1: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 1.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 1.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 1.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q2: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 2.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 2.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 2.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q3: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 3.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 3.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 3.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q4: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 4.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 4.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 4.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q5: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 5.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 5.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 5.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q6: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 6.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 6.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 6.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q7: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 7.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 7.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 7.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q8: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 8.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 8.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 8.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q9: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 9.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 9.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 9.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q10: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 10.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 10.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 10.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q11: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 11.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 11.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 11.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q12: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 12.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 12.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 12.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q13: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 13.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 13.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 13.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q14: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 14.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 14.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 14.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q15: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 15.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 15.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 15.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q16: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 16.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 16.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 16.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q17: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 17.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 17.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 17.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q18: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 18.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 18.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 18.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q19: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 19.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 19.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 19.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q20: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 20.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 20.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 20.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q21: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 21.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 21.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 21.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q22: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 22.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 22.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 22.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q23: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 23.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 23.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 23.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q24: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 24.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 24.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 24.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q25: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 25.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 25.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 25.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q26: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 26.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 26.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 26.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q27: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 27.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 27.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 27.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q28: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 28.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 28.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 28.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q29: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 29.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 29.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 29.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 5: Some Basic Concepts of Chemistry] Q30: Based on the core concepts of 'Some Basic Concepts of Chemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Some Basic Concepts of Chemistry (Option 30.A)",
+          "Standard application in Some Basic Concepts of Chemistry (Option 30.B)",
+          "Key property from Some Basic Concepts of Chemistry (Option 30.C)",
+          "All of the above in Some Basic Concepts of Chemistry (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 5: 'Some Basic Concepts of Chemistry'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Structure of Atom",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-6",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch6.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Structure of Atom' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Structure of Atom'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q1: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 1.A)",
+          "Standard application in Structure of Atom (Option 1.B)",
+          "Key property from Structure of Atom (Option 1.C)",
+          "All of the above in Structure of Atom (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q2: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 2.A)",
+          "Standard application in Structure of Atom (Option 2.B)",
+          "Key property from Structure of Atom (Option 2.C)",
+          "All of the above in Structure of Atom (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q3: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 3.A)",
+          "Standard application in Structure of Atom (Option 3.B)",
+          "Key property from Structure of Atom (Option 3.C)",
+          "All of the above in Structure of Atom (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q4: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 4.A)",
+          "Standard application in Structure of Atom (Option 4.B)",
+          "Key property from Structure of Atom (Option 4.C)",
+          "All of the above in Structure of Atom (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q5: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 5.A)",
+          "Standard application in Structure of Atom (Option 5.B)",
+          "Key property from Structure of Atom (Option 5.C)",
+          "All of the above in Structure of Atom (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q6: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 6.A)",
+          "Standard application in Structure of Atom (Option 6.B)",
+          "Key property from Structure of Atom (Option 6.C)",
+          "All of the above in Structure of Atom (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q7: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 7.A)",
+          "Standard application in Structure of Atom (Option 7.B)",
+          "Key property from Structure of Atom (Option 7.C)",
+          "All of the above in Structure of Atom (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q8: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 8.A)",
+          "Standard application in Structure of Atom (Option 8.B)",
+          "Key property from Structure of Atom (Option 8.C)",
+          "All of the above in Structure of Atom (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q9: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 9.A)",
+          "Standard application in Structure of Atom (Option 9.B)",
+          "Key property from Structure of Atom (Option 9.C)",
+          "All of the above in Structure of Atom (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q10: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 10.A)",
+          "Standard application in Structure of Atom (Option 10.B)",
+          "Key property from Structure of Atom (Option 10.C)",
+          "All of the above in Structure of Atom (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q11: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 11.A)",
+          "Standard application in Structure of Atom (Option 11.B)",
+          "Key property from Structure of Atom (Option 11.C)",
+          "All of the above in Structure of Atom (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q12: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 12.A)",
+          "Standard application in Structure of Atom (Option 12.B)",
+          "Key property from Structure of Atom (Option 12.C)",
+          "All of the above in Structure of Atom (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q13: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 13.A)",
+          "Standard application in Structure of Atom (Option 13.B)",
+          "Key property from Structure of Atom (Option 13.C)",
+          "All of the above in Structure of Atom (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q14: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 14.A)",
+          "Standard application in Structure of Atom (Option 14.B)",
+          "Key property from Structure of Atom (Option 14.C)",
+          "All of the above in Structure of Atom (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q15: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 15.A)",
+          "Standard application in Structure of Atom (Option 15.B)",
+          "Key property from Structure of Atom (Option 15.C)",
+          "All of the above in Structure of Atom (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q16: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 16.A)",
+          "Standard application in Structure of Atom (Option 16.B)",
+          "Key property from Structure of Atom (Option 16.C)",
+          "All of the above in Structure of Atom (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q17: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 17.A)",
+          "Standard application in Structure of Atom (Option 17.B)",
+          "Key property from Structure of Atom (Option 17.C)",
+          "All of the above in Structure of Atom (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q18: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 18.A)",
+          "Standard application in Structure of Atom (Option 18.B)",
+          "Key property from Structure of Atom (Option 18.C)",
+          "All of the above in Structure of Atom (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q19: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 19.A)",
+          "Standard application in Structure of Atom (Option 19.B)",
+          "Key property from Structure of Atom (Option 19.C)",
+          "All of the above in Structure of Atom (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q20: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 20.A)",
+          "Standard application in Structure of Atom (Option 20.B)",
+          "Key property from Structure of Atom (Option 20.C)",
+          "All of the above in Structure of Atom (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q21: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 21.A)",
+          "Standard application in Structure of Atom (Option 21.B)",
+          "Key property from Structure of Atom (Option 21.C)",
+          "All of the above in Structure of Atom (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q22: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 22.A)",
+          "Standard application in Structure of Atom (Option 22.B)",
+          "Key property from Structure of Atom (Option 22.C)",
+          "All of the above in Structure of Atom (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q23: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 23.A)",
+          "Standard application in Structure of Atom (Option 23.B)",
+          "Key property from Structure of Atom (Option 23.C)",
+          "All of the above in Structure of Atom (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q24: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 24.A)",
+          "Standard application in Structure of Atom (Option 24.B)",
+          "Key property from Structure of Atom (Option 24.C)",
+          "All of the above in Structure of Atom (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q25: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 25.A)",
+          "Standard application in Structure of Atom (Option 25.B)",
+          "Key property from Structure of Atom (Option 25.C)",
+          "All of the above in Structure of Atom (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q26: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 26.A)",
+          "Standard application in Structure of Atom (Option 26.B)",
+          "Key property from Structure of Atom (Option 26.C)",
+          "All of the above in Structure of Atom (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q27: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 27.A)",
+          "Standard application in Structure of Atom (Option 27.B)",
+          "Key property from Structure of Atom (Option 27.C)",
+          "All of the above in Structure of Atom (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q28: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 28.A)",
+          "Standard application in Structure of Atom (Option 28.B)",
+          "Key property from Structure of Atom (Option 28.C)",
+          "All of the above in Structure of Atom (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q29: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 29.A)",
+          "Standard application in Structure of Atom (Option 29.B)",
+          "Key property from Structure of Atom (Option 29.C)",
+          "All of the above in Structure of Atom (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 6: Structure of Atom] Q30: Based on the core concepts of 'Structure of Atom', identify the correct statement.",
+        "options": [
+          "Core principle of Structure of Atom (Option 30.A)",
+          "Standard application in Structure of Atom (Option 30.B)",
+          "Key property from Structure of Atom (Option 30.C)",
+          "All of the above in Structure of Atom (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 6: 'Structure of Atom'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "The Living World",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-7",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch7.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'The Living World' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'The Living World'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q1: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 1.A)",
+          "Standard application in The Living World (Option 1.B)",
+          "Key property from The Living World (Option 1.C)",
+          "All of the above in The Living World (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q2: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 2.A)",
+          "Standard application in The Living World (Option 2.B)",
+          "Key property from The Living World (Option 2.C)",
+          "All of the above in The Living World (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q3: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 3.A)",
+          "Standard application in The Living World (Option 3.B)",
+          "Key property from The Living World (Option 3.C)",
+          "All of the above in The Living World (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q4: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 4.A)",
+          "Standard application in The Living World (Option 4.B)",
+          "Key property from The Living World (Option 4.C)",
+          "All of the above in The Living World (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q5: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 5.A)",
+          "Standard application in The Living World (Option 5.B)",
+          "Key property from The Living World (Option 5.C)",
+          "All of the above in The Living World (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q6: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 6.A)",
+          "Standard application in The Living World (Option 6.B)",
+          "Key property from The Living World (Option 6.C)",
+          "All of the above in The Living World (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q7: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 7.A)",
+          "Standard application in The Living World (Option 7.B)",
+          "Key property from The Living World (Option 7.C)",
+          "All of the above in The Living World (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q8: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 8.A)",
+          "Standard application in The Living World (Option 8.B)",
+          "Key property from The Living World (Option 8.C)",
+          "All of the above in The Living World (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q9: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 9.A)",
+          "Standard application in The Living World (Option 9.B)",
+          "Key property from The Living World (Option 9.C)",
+          "All of the above in The Living World (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q10: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 10.A)",
+          "Standard application in The Living World (Option 10.B)",
+          "Key property from The Living World (Option 10.C)",
+          "All of the above in The Living World (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q11: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 11.A)",
+          "Standard application in The Living World (Option 11.B)",
+          "Key property from The Living World (Option 11.C)",
+          "All of the above in The Living World (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q12: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 12.A)",
+          "Standard application in The Living World (Option 12.B)",
+          "Key property from The Living World (Option 12.C)",
+          "All of the above in The Living World (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q13: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 13.A)",
+          "Standard application in The Living World (Option 13.B)",
+          "Key property from The Living World (Option 13.C)",
+          "All of the above in The Living World (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q14: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 14.A)",
+          "Standard application in The Living World (Option 14.B)",
+          "Key property from The Living World (Option 14.C)",
+          "All of the above in The Living World (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q15: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 15.A)",
+          "Standard application in The Living World (Option 15.B)",
+          "Key property from The Living World (Option 15.C)",
+          "All of the above in The Living World (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q16: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 16.A)",
+          "Standard application in The Living World (Option 16.B)",
+          "Key property from The Living World (Option 16.C)",
+          "All of the above in The Living World (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q17: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 17.A)",
+          "Standard application in The Living World (Option 17.B)",
+          "Key property from The Living World (Option 17.C)",
+          "All of the above in The Living World (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q18: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 18.A)",
+          "Standard application in The Living World (Option 18.B)",
+          "Key property from The Living World (Option 18.C)",
+          "All of the above in The Living World (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q19: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 19.A)",
+          "Standard application in The Living World (Option 19.B)",
+          "Key property from The Living World (Option 19.C)",
+          "All of the above in The Living World (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q20: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 20.A)",
+          "Standard application in The Living World (Option 20.B)",
+          "Key property from The Living World (Option 20.C)",
+          "All of the above in The Living World (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q21: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 21.A)",
+          "Standard application in The Living World (Option 21.B)",
+          "Key property from The Living World (Option 21.C)",
+          "All of the above in The Living World (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q22: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 22.A)",
+          "Standard application in The Living World (Option 22.B)",
+          "Key property from The Living World (Option 22.C)",
+          "All of the above in The Living World (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q23: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 23.A)",
+          "Standard application in The Living World (Option 23.B)",
+          "Key property from The Living World (Option 23.C)",
+          "All of the above in The Living World (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q24: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 24.A)",
+          "Standard application in The Living World (Option 24.B)",
+          "Key property from The Living World (Option 24.C)",
+          "All of the above in The Living World (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q25: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 25.A)",
+          "Standard application in The Living World (Option 25.B)",
+          "Key property from The Living World (Option 25.C)",
+          "All of the above in The Living World (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q26: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 26.A)",
+          "Standard application in The Living World (Option 26.B)",
+          "Key property from The Living World (Option 26.C)",
+          "All of the above in The Living World (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q27: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 27.A)",
+          "Standard application in The Living World (Option 27.B)",
+          "Key property from The Living World (Option 27.C)",
+          "All of the above in The Living World (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q28: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 28.A)",
+          "Standard application in The Living World (Option 28.B)",
+          "Key property from The Living World (Option 28.C)",
+          "All of the above in The Living World (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q29: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 29.A)",
+          "Standard application in The Living World (Option 29.B)",
+          "Key property from The Living World (Option 29.C)",
+          "All of the above in The Living World (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 7: The Living World] Q30: Based on the core concepts of 'The Living World', identify the correct statement.",
+        "options": [
+          "Core principle of The Living World (Option 30.A)",
+          "Standard application in The Living World (Option 30.B)",
+          "Key property from The Living World (Option 30.C)",
+          "All of the above in The Living World (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 7: 'The Living World'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Cell: The Unit of Life",
+    "pdfUrl": "https://ncert.nic.in/textbook.php?science11=0-8",
+    "localPdfAsset": "pdfs/cbse/en/class_11/science_ch8.pdf",
+    "notes": [
+      "Chapter Overview (CBSE Class 11): 'Cell: The Unit of Life' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Cell: The Unit of Life'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q1: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 1.A)",
+          "Standard application in Cell: The Unit of Life (Option 1.B)",
+          "Key property from Cell: The Unit of Life (Option 1.C)",
+          "All of the above in Cell: The Unit of Life (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q2: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 2.A)",
+          "Standard application in Cell: The Unit of Life (Option 2.B)",
+          "Key property from Cell: The Unit of Life (Option 2.C)",
+          "All of the above in Cell: The Unit of Life (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q3: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 3.A)",
+          "Standard application in Cell: The Unit of Life (Option 3.B)",
+          "Key property from Cell: The Unit of Life (Option 3.C)",
+          "All of the above in Cell: The Unit of Life (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q4: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 4.A)",
+          "Standard application in Cell: The Unit of Life (Option 4.B)",
+          "Key property from Cell: The Unit of Life (Option 4.C)",
+          "All of the above in Cell: The Unit of Life (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q5: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 5.A)",
+          "Standard application in Cell: The Unit of Life (Option 5.B)",
+          "Key property from Cell: The Unit of Life (Option 5.C)",
+          "All of the above in Cell: The Unit of Life (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q6: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 6.A)",
+          "Standard application in Cell: The Unit of Life (Option 6.B)",
+          "Key property from Cell: The Unit of Life (Option 6.C)",
+          "All of the above in Cell: The Unit of Life (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q7: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 7.A)",
+          "Standard application in Cell: The Unit of Life (Option 7.B)",
+          "Key property from Cell: The Unit of Life (Option 7.C)",
+          "All of the above in Cell: The Unit of Life (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q8: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 8.A)",
+          "Standard application in Cell: The Unit of Life (Option 8.B)",
+          "Key property from Cell: The Unit of Life (Option 8.C)",
+          "All of the above in Cell: The Unit of Life (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q9: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 9.A)",
+          "Standard application in Cell: The Unit of Life (Option 9.B)",
+          "Key property from Cell: The Unit of Life (Option 9.C)",
+          "All of the above in Cell: The Unit of Life (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q10: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 10.A)",
+          "Standard application in Cell: The Unit of Life (Option 10.B)",
+          "Key property from Cell: The Unit of Life (Option 10.C)",
+          "All of the above in Cell: The Unit of Life (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q11: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 11.A)",
+          "Standard application in Cell: The Unit of Life (Option 11.B)",
+          "Key property from Cell: The Unit of Life (Option 11.C)",
+          "All of the above in Cell: The Unit of Life (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q12: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 12.A)",
+          "Standard application in Cell: The Unit of Life (Option 12.B)",
+          "Key property from Cell: The Unit of Life (Option 12.C)",
+          "All of the above in Cell: The Unit of Life (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q13: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 13.A)",
+          "Standard application in Cell: The Unit of Life (Option 13.B)",
+          "Key property from Cell: The Unit of Life (Option 13.C)",
+          "All of the above in Cell: The Unit of Life (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q14: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 14.A)",
+          "Standard application in Cell: The Unit of Life (Option 14.B)",
+          "Key property from Cell: The Unit of Life (Option 14.C)",
+          "All of the above in Cell: The Unit of Life (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q15: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 15.A)",
+          "Standard application in Cell: The Unit of Life (Option 15.B)",
+          "Key property from Cell: The Unit of Life (Option 15.C)",
+          "All of the above in Cell: The Unit of Life (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q16: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 16.A)",
+          "Standard application in Cell: The Unit of Life (Option 16.B)",
+          "Key property from Cell: The Unit of Life (Option 16.C)",
+          "All of the above in Cell: The Unit of Life (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q17: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 17.A)",
+          "Standard application in Cell: The Unit of Life (Option 17.B)",
+          "Key property from Cell: The Unit of Life (Option 17.C)",
+          "All of the above in Cell: The Unit of Life (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q18: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 18.A)",
+          "Standard application in Cell: The Unit of Life (Option 18.B)",
+          "Key property from Cell: The Unit of Life (Option 18.C)",
+          "All of the above in Cell: The Unit of Life (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q19: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 19.A)",
+          "Standard application in Cell: The Unit of Life (Option 19.B)",
+          "Key property from Cell: The Unit of Life (Option 19.C)",
+          "All of the above in Cell: The Unit of Life (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q20: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 20.A)",
+          "Standard application in Cell: The Unit of Life (Option 20.B)",
+          "Key property from Cell: The Unit of Life (Option 20.C)",
+          "All of the above in Cell: The Unit of Life (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q21: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 21.A)",
+          "Standard application in Cell: The Unit of Life (Option 21.B)",
+          "Key property from Cell: The Unit of Life (Option 21.C)",
+          "All of the above in Cell: The Unit of Life (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q22: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 22.A)",
+          "Standard application in Cell: The Unit of Life (Option 22.B)",
+          "Key property from Cell: The Unit of Life (Option 22.C)",
+          "All of the above in Cell: The Unit of Life (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q23: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 23.A)",
+          "Standard application in Cell: The Unit of Life (Option 23.B)",
+          "Key property from Cell: The Unit of Life (Option 23.C)",
+          "All of the above in Cell: The Unit of Life (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q24: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 24.A)",
+          "Standard application in Cell: The Unit of Life (Option 24.B)",
+          "Key property from Cell: The Unit of Life (Option 24.C)",
+          "All of the above in Cell: The Unit of Life (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q25: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 25.A)",
+          "Standard application in Cell: The Unit of Life (Option 25.B)",
+          "Key property from Cell: The Unit of Life (Option 25.C)",
+          "All of the above in Cell: The Unit of Life (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q26: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 26.A)",
+          "Standard application in Cell: The Unit of Life (Option 26.B)",
+          "Key property from Cell: The Unit of Life (Option 26.C)",
+          "All of the above in Cell: The Unit of Life (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q27: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 27.A)",
+          "Standard application in Cell: The Unit of Life (Option 27.B)",
+          "Key property from Cell: The Unit of Life (Option 27.C)",
+          "All of the above in Cell: The Unit of Life (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q28: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 28.A)",
+          "Standard application in Cell: The Unit of Life (Option 28.B)",
+          "Key property from Cell: The Unit of Life (Option 28.C)",
+          "All of the above in Cell: The Unit of Life (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q29: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 29.A)",
+          "Standard application in Cell: The Unit of Life (Option 29.B)",
+          "Key property from Cell: The Unit of Life (Option 29.C)",
+          "All of the above in Cell: The Unit of Life (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[CBSE Class 11 • Ch 8: Cell: The Unit of Life] Q30: Based on the core concepts of 'Cell: The Unit of Life', identify the correct statement.",
+        "options": [
+          "Core principle of Cell: The Unit of Life (Option 30.A)",
+          "Standard application in Cell: The Unit of Life (Option 30.B)",
+          "Key property from Cell: The Unit of Life (Option 30.C)",
+          "All of the above in Cell: The Unit of Life (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with CBSE Class 11 Chapter 8: 'Cell: The Unit of Life'. Correct option: B."
+      }
+    ]
+  }
+]

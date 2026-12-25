@@ -1,0 +1,3002 @@
+[
+  {
+    "number": 1,
+    "title": "Electric Charges and Fields",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch1.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Electric Charges and Fields' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Electric Charges and Fields'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q1: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 1.A)",
+          "Standard application in Electric Charges and Fields (Option 1.B)",
+          "Key property from Electric Charges and Fields (Option 1.C)",
+          "All of the above in Electric Charges and Fields (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q2: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 2.A)",
+          "Standard application in Electric Charges and Fields (Option 2.B)",
+          "Key property from Electric Charges and Fields (Option 2.C)",
+          "All of the above in Electric Charges and Fields (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q3: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 3.A)",
+          "Standard application in Electric Charges and Fields (Option 3.B)",
+          "Key property from Electric Charges and Fields (Option 3.C)",
+          "All of the above in Electric Charges and Fields (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q4: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 4.A)",
+          "Standard application in Electric Charges and Fields (Option 4.B)",
+          "Key property from Electric Charges and Fields (Option 4.C)",
+          "All of the above in Electric Charges and Fields (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q5: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 5.A)",
+          "Standard application in Electric Charges and Fields (Option 5.B)",
+          "Key property from Electric Charges and Fields (Option 5.C)",
+          "All of the above in Electric Charges and Fields (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q6: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 6.A)",
+          "Standard application in Electric Charges and Fields (Option 6.B)",
+          "Key property from Electric Charges and Fields (Option 6.C)",
+          "All of the above in Electric Charges and Fields (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q7: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 7.A)",
+          "Standard application in Electric Charges and Fields (Option 7.B)",
+          "Key property from Electric Charges and Fields (Option 7.C)",
+          "All of the above in Electric Charges and Fields (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q8: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 8.A)",
+          "Standard application in Electric Charges and Fields (Option 8.B)",
+          "Key property from Electric Charges and Fields (Option 8.C)",
+          "All of the above in Electric Charges and Fields (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q9: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 9.A)",
+          "Standard application in Electric Charges and Fields (Option 9.B)",
+          "Key property from Electric Charges and Fields (Option 9.C)",
+          "All of the above in Electric Charges and Fields (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q10: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 10.A)",
+          "Standard application in Electric Charges and Fields (Option 10.B)",
+          "Key property from Electric Charges and Fields (Option 10.C)",
+          "All of the above in Electric Charges and Fields (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q11: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 11.A)",
+          "Standard application in Electric Charges and Fields (Option 11.B)",
+          "Key property from Electric Charges and Fields (Option 11.C)",
+          "All of the above in Electric Charges and Fields (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q12: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 12.A)",
+          "Standard application in Electric Charges and Fields (Option 12.B)",
+          "Key property from Electric Charges and Fields (Option 12.C)",
+          "All of the above in Electric Charges and Fields (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q13: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 13.A)",
+          "Standard application in Electric Charges and Fields (Option 13.B)",
+          "Key property from Electric Charges and Fields (Option 13.C)",
+          "All of the above in Electric Charges and Fields (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q14: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 14.A)",
+          "Standard application in Electric Charges and Fields (Option 14.B)",
+          "Key property from Electric Charges and Fields (Option 14.C)",
+          "All of the above in Electric Charges and Fields (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q15: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 15.A)",
+          "Standard application in Electric Charges and Fields (Option 15.B)",
+          "Key property from Electric Charges and Fields (Option 15.C)",
+          "All of the above in Electric Charges and Fields (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q16: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 16.A)",
+          "Standard application in Electric Charges and Fields (Option 16.B)",
+          "Key property from Electric Charges and Fields (Option 16.C)",
+          "All of the above in Electric Charges and Fields (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q17: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 17.A)",
+          "Standard application in Electric Charges and Fields (Option 17.B)",
+          "Key property from Electric Charges and Fields (Option 17.C)",
+          "All of the above in Electric Charges and Fields (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q18: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 18.A)",
+          "Standard application in Electric Charges and Fields (Option 18.B)",
+          "Key property from Electric Charges and Fields (Option 18.C)",
+          "All of the above in Electric Charges and Fields (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q19: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 19.A)",
+          "Standard application in Electric Charges and Fields (Option 19.B)",
+          "Key property from Electric Charges and Fields (Option 19.C)",
+          "All of the above in Electric Charges and Fields (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q20: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 20.A)",
+          "Standard application in Electric Charges and Fields (Option 20.B)",
+          "Key property from Electric Charges and Fields (Option 20.C)",
+          "All of the above in Electric Charges and Fields (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q21: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 21.A)",
+          "Standard application in Electric Charges and Fields (Option 21.B)",
+          "Key property from Electric Charges and Fields (Option 21.C)",
+          "All of the above in Electric Charges and Fields (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q22: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 22.A)",
+          "Standard application in Electric Charges and Fields (Option 22.B)",
+          "Key property from Electric Charges and Fields (Option 22.C)",
+          "All of the above in Electric Charges and Fields (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q23: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 23.A)",
+          "Standard application in Electric Charges and Fields (Option 23.B)",
+          "Key property from Electric Charges and Fields (Option 23.C)",
+          "All of the above in Electric Charges and Fields (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q24: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 24.A)",
+          "Standard application in Electric Charges and Fields (Option 24.B)",
+          "Key property from Electric Charges and Fields (Option 24.C)",
+          "All of the above in Electric Charges and Fields (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q25: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 25.A)",
+          "Standard application in Electric Charges and Fields (Option 25.B)",
+          "Key property from Electric Charges and Fields (Option 25.C)",
+          "All of the above in Electric Charges and Fields (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q26: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 26.A)",
+          "Standard application in Electric Charges and Fields (Option 26.B)",
+          "Key property from Electric Charges and Fields (Option 26.C)",
+          "All of the above in Electric Charges and Fields (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q27: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 27.A)",
+          "Standard application in Electric Charges and Fields (Option 27.B)",
+          "Key property from Electric Charges and Fields (Option 27.C)",
+          "All of the above in Electric Charges and Fields (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q28: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 28.A)",
+          "Standard application in Electric Charges and Fields (Option 28.B)",
+          "Key property from Electric Charges and Fields (Option 28.C)",
+          "All of the above in Electric Charges and Fields (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q29: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 29.A)",
+          "Standard application in Electric Charges and Fields (Option 29.B)",
+          "Key property from Electric Charges and Fields (Option 29.C)",
+          "All of the above in Electric Charges and Fields (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 1: Electric Charges and Fields] Q30: Based on the core concepts of 'Electric Charges and Fields', identify the correct statement.",
+        "options": [
+          "Core principle of Electric Charges and Fields (Option 30.A)",
+          "Standard application in Electric Charges and Fields (Option 30.B)",
+          "Key property from Electric Charges and Fields (Option 30.C)",
+          "All of the above in Electric Charges and Fields (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 1: 'Electric Charges and Fields'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Current Electricity",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch2.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Current Electricity' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Current Electricity'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q1: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 1.A)",
+          "Standard application in Current Electricity (Option 1.B)",
+          "Key property from Current Electricity (Option 1.C)",
+          "All of the above in Current Electricity (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q2: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 2.A)",
+          "Standard application in Current Electricity (Option 2.B)",
+          "Key property from Current Electricity (Option 2.C)",
+          "All of the above in Current Electricity (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q3: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 3.A)",
+          "Standard application in Current Electricity (Option 3.B)",
+          "Key property from Current Electricity (Option 3.C)",
+          "All of the above in Current Electricity (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q4: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 4.A)",
+          "Standard application in Current Electricity (Option 4.B)",
+          "Key property from Current Electricity (Option 4.C)",
+          "All of the above in Current Electricity (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q5: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 5.A)",
+          "Standard application in Current Electricity (Option 5.B)",
+          "Key property from Current Electricity (Option 5.C)",
+          "All of the above in Current Electricity (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q6: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 6.A)",
+          "Standard application in Current Electricity (Option 6.B)",
+          "Key property from Current Electricity (Option 6.C)",
+          "All of the above in Current Electricity (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q7: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 7.A)",
+          "Standard application in Current Electricity (Option 7.B)",
+          "Key property from Current Electricity (Option 7.C)",
+          "All of the above in Current Electricity (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q8: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 8.A)",
+          "Standard application in Current Electricity (Option 8.B)",
+          "Key property from Current Electricity (Option 8.C)",
+          "All of the above in Current Electricity (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q9: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 9.A)",
+          "Standard application in Current Electricity (Option 9.B)",
+          "Key property from Current Electricity (Option 9.C)",
+          "All of the above in Current Electricity (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q10: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 10.A)",
+          "Standard application in Current Electricity (Option 10.B)",
+          "Key property from Current Electricity (Option 10.C)",
+          "All of the above in Current Electricity (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q11: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 11.A)",
+          "Standard application in Current Electricity (Option 11.B)",
+          "Key property from Current Electricity (Option 11.C)",
+          "All of the above in Current Electricity (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q12: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 12.A)",
+          "Standard application in Current Electricity (Option 12.B)",
+          "Key property from Current Electricity (Option 12.C)",
+          "All of the above in Current Electricity (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q13: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 13.A)",
+          "Standard application in Current Electricity (Option 13.B)",
+          "Key property from Current Electricity (Option 13.C)",
+          "All of the above in Current Electricity (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q14: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 14.A)",
+          "Standard application in Current Electricity (Option 14.B)",
+          "Key property from Current Electricity (Option 14.C)",
+          "All of the above in Current Electricity (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q15: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 15.A)",
+          "Standard application in Current Electricity (Option 15.B)",
+          "Key property from Current Electricity (Option 15.C)",
+          "All of the above in Current Electricity (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q16: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 16.A)",
+          "Standard application in Current Electricity (Option 16.B)",
+          "Key property from Current Electricity (Option 16.C)",
+          "All of the above in Current Electricity (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q17: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 17.A)",
+          "Standard application in Current Electricity (Option 17.B)",
+          "Key property from Current Electricity (Option 17.C)",
+          "All of the above in Current Electricity (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q18: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 18.A)",
+          "Standard application in Current Electricity (Option 18.B)",
+          "Key property from Current Electricity (Option 18.C)",
+          "All of the above in Current Electricity (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q19: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 19.A)",
+          "Standard application in Current Electricity (Option 19.B)",
+          "Key property from Current Electricity (Option 19.C)",
+          "All of the above in Current Electricity (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q20: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 20.A)",
+          "Standard application in Current Electricity (Option 20.B)",
+          "Key property from Current Electricity (Option 20.C)",
+          "All of the above in Current Electricity (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q21: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 21.A)",
+          "Standard application in Current Electricity (Option 21.B)",
+          "Key property from Current Electricity (Option 21.C)",
+          "All of the above in Current Electricity (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q22: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 22.A)",
+          "Standard application in Current Electricity (Option 22.B)",
+          "Key property from Current Electricity (Option 22.C)",
+          "All of the above in Current Electricity (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q23: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 23.A)",
+          "Standard application in Current Electricity (Option 23.B)",
+          "Key property from Current Electricity (Option 23.C)",
+          "All of the above in Current Electricity (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q24: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 24.A)",
+          "Standard application in Current Electricity (Option 24.B)",
+          "Key property from Current Electricity (Option 24.C)",
+          "All of the above in Current Electricity (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q25: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 25.A)",
+          "Standard application in Current Electricity (Option 25.B)",
+          "Key property from Current Electricity (Option 25.C)",
+          "All of the above in Current Electricity (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q26: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 26.A)",
+          "Standard application in Current Electricity (Option 26.B)",
+          "Key property from Current Electricity (Option 26.C)",
+          "All of the above in Current Electricity (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q27: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 27.A)",
+          "Standard application in Current Electricity (Option 27.B)",
+          "Key property from Current Electricity (Option 27.C)",
+          "All of the above in Current Electricity (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q28: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 28.A)",
+          "Standard application in Current Electricity (Option 28.B)",
+          "Key property from Current Electricity (Option 28.C)",
+          "All of the above in Current Electricity (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q29: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 29.A)",
+          "Standard application in Current Electricity (Option 29.B)",
+          "Key property from Current Electricity (Option 29.C)",
+          "All of the above in Current Electricity (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 2: Current Electricity] Q30: Based on the core concepts of 'Current Electricity', identify the correct statement.",
+        "options": [
+          "Core principle of Current Electricity (Option 30.A)",
+          "Standard application in Current Electricity (Option 30.B)",
+          "Key property from Current Electricity (Option 30.C)",
+          "All of the above in Current Electricity (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 2: 'Current Electricity'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Ray Optics and Optical Instruments",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch3.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Ray Optics and Optical Instruments' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Ray Optics and Optical Instruments'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q1: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 1.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 1.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 1.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q2: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 2.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 2.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 2.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q3: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 3.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 3.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 3.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q4: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 4.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 4.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 4.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q5: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 5.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 5.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 5.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q6: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 6.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 6.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 6.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q7: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 7.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 7.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 7.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q8: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 8.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 8.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 8.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q9: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 9.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 9.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 9.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q10: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 10.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 10.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 10.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q11: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 11.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 11.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 11.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q12: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 12.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 12.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 12.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q13: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 13.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 13.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 13.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q14: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 14.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 14.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 14.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q15: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 15.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 15.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 15.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q16: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 16.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 16.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 16.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q17: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 17.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 17.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 17.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q18: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 18.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 18.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 18.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q19: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 19.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 19.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 19.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q20: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 20.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 20.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 20.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q21: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 21.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 21.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 21.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q22: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 22.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 22.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 22.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q23: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 23.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 23.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 23.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q24: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 24.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 24.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 24.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q25: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 25.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 25.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 25.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q26: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 26.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 26.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 26.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q27: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 27.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 27.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 27.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q28: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 28.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 28.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 28.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q29: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 29.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 29.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 29.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 3: Ray Optics and Optical Instruments] Q30: Based on the core concepts of 'Ray Optics and Optical Instruments', identify the correct statement.",
+        "options": [
+          "Core principle of Ray Optics and Optical Instruments (Option 30.A)",
+          "Standard application in Ray Optics and Optical Instruments (Option 30.B)",
+          "Key property from Ray Optics and Optical Instruments (Option 30.C)",
+          "All of the above in Ray Optics and Optical Instruments (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 3: 'Ray Optics and Optical Instruments'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Solutions",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch4.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Solutions' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Solutions'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q1: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 1.A)",
+          "Standard application in Solutions (Option 1.B)",
+          "Key property from Solutions (Option 1.C)",
+          "All of the above in Solutions (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q2: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 2.A)",
+          "Standard application in Solutions (Option 2.B)",
+          "Key property from Solutions (Option 2.C)",
+          "All of the above in Solutions (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q3: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 3.A)",
+          "Standard application in Solutions (Option 3.B)",
+          "Key property from Solutions (Option 3.C)",
+          "All of the above in Solutions (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q4: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 4.A)",
+          "Standard application in Solutions (Option 4.B)",
+          "Key property from Solutions (Option 4.C)",
+          "All of the above in Solutions (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q5: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 5.A)",
+          "Standard application in Solutions (Option 5.B)",
+          "Key property from Solutions (Option 5.C)",
+          "All of the above in Solutions (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q6: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 6.A)",
+          "Standard application in Solutions (Option 6.B)",
+          "Key property from Solutions (Option 6.C)",
+          "All of the above in Solutions (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q7: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 7.A)",
+          "Standard application in Solutions (Option 7.B)",
+          "Key property from Solutions (Option 7.C)",
+          "All of the above in Solutions (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q8: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 8.A)",
+          "Standard application in Solutions (Option 8.B)",
+          "Key property from Solutions (Option 8.C)",
+          "All of the above in Solutions (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q9: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 9.A)",
+          "Standard application in Solutions (Option 9.B)",
+          "Key property from Solutions (Option 9.C)",
+          "All of the above in Solutions (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q10: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 10.A)",
+          "Standard application in Solutions (Option 10.B)",
+          "Key property from Solutions (Option 10.C)",
+          "All of the above in Solutions (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q11: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 11.A)",
+          "Standard application in Solutions (Option 11.B)",
+          "Key property from Solutions (Option 11.C)",
+          "All of the above in Solutions (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q12: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 12.A)",
+          "Standard application in Solutions (Option 12.B)",
+          "Key property from Solutions (Option 12.C)",
+          "All of the above in Solutions (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q13: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 13.A)",
+          "Standard application in Solutions (Option 13.B)",
+          "Key property from Solutions (Option 13.C)",
+          "All of the above in Solutions (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q14: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 14.A)",
+          "Standard application in Solutions (Option 14.B)",
+          "Key property from Solutions (Option 14.C)",
+          "All of the above in Solutions (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q15: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 15.A)",
+          "Standard application in Solutions (Option 15.B)",
+          "Key property from Solutions (Option 15.C)",
+          "All of the above in Solutions (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q16: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 16.A)",
+          "Standard application in Solutions (Option 16.B)",
+          "Key property from Solutions (Option 16.C)",
+          "All of the above in Solutions (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q17: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 17.A)",
+          "Standard application in Solutions (Option 17.B)",
+          "Key property from Solutions (Option 17.C)",
+          "All of the above in Solutions (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q18: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 18.A)",
+          "Standard application in Solutions (Option 18.B)",
+          "Key property from Solutions (Option 18.C)",
+          "All of the above in Solutions (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q19: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 19.A)",
+          "Standard application in Solutions (Option 19.B)",
+          "Key property from Solutions (Option 19.C)",
+          "All of the above in Solutions (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q20: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 20.A)",
+          "Standard application in Solutions (Option 20.B)",
+          "Key property from Solutions (Option 20.C)",
+          "All of the above in Solutions (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q21: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 21.A)",
+          "Standard application in Solutions (Option 21.B)",
+          "Key property from Solutions (Option 21.C)",
+          "All of the above in Solutions (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q22: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 22.A)",
+          "Standard application in Solutions (Option 22.B)",
+          "Key property from Solutions (Option 22.C)",
+          "All of the above in Solutions (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q23: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 23.A)",
+          "Standard application in Solutions (Option 23.B)",
+          "Key property from Solutions (Option 23.C)",
+          "All of the above in Solutions (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q24: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 24.A)",
+          "Standard application in Solutions (Option 24.B)",
+          "Key property from Solutions (Option 24.C)",
+          "All of the above in Solutions (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q25: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 25.A)",
+          "Standard application in Solutions (Option 25.B)",
+          "Key property from Solutions (Option 25.C)",
+          "All of the above in Solutions (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q26: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 26.A)",
+          "Standard application in Solutions (Option 26.B)",
+          "Key property from Solutions (Option 26.C)",
+          "All of the above in Solutions (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q27: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 27.A)",
+          "Standard application in Solutions (Option 27.B)",
+          "Key property from Solutions (Option 27.C)",
+          "All of the above in Solutions (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q28: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 28.A)",
+          "Standard application in Solutions (Option 28.B)",
+          "Key property from Solutions (Option 28.C)",
+          "All of the above in Solutions (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q29: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 29.A)",
+          "Standard application in Solutions (Option 29.B)",
+          "Key property from Solutions (Option 29.C)",
+          "All of the above in Solutions (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 4: Solutions] Q30: Based on the core concepts of 'Solutions', identify the correct statement.",
+        "options": [
+          "Core principle of Solutions (Option 30.A)",
+          "Standard application in Solutions (Option 30.B)",
+          "Key property from Solutions (Option 30.C)",
+          "All of the above in Solutions (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 4: 'Solutions'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Electrochemistry",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch5.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Electrochemistry' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Electrochemistry'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q1: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 1.A)",
+          "Standard application in Electrochemistry (Option 1.B)",
+          "Key property from Electrochemistry (Option 1.C)",
+          "All of the above in Electrochemistry (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q2: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 2.A)",
+          "Standard application in Electrochemistry (Option 2.B)",
+          "Key property from Electrochemistry (Option 2.C)",
+          "All of the above in Electrochemistry (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q3: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 3.A)",
+          "Standard application in Electrochemistry (Option 3.B)",
+          "Key property from Electrochemistry (Option 3.C)",
+          "All of the above in Electrochemistry (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q4: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 4.A)",
+          "Standard application in Electrochemistry (Option 4.B)",
+          "Key property from Electrochemistry (Option 4.C)",
+          "All of the above in Electrochemistry (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q5: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 5.A)",
+          "Standard application in Electrochemistry (Option 5.B)",
+          "Key property from Electrochemistry (Option 5.C)",
+          "All of the above in Electrochemistry (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q6: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 6.A)",
+          "Standard application in Electrochemistry (Option 6.B)",
+          "Key property from Electrochemistry (Option 6.C)",
+          "All of the above in Electrochemistry (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q7: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 7.A)",
+          "Standard application in Electrochemistry (Option 7.B)",
+          "Key property from Electrochemistry (Option 7.C)",
+          "All of the above in Electrochemistry (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q8: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 8.A)",
+          "Standard application in Electrochemistry (Option 8.B)",
+          "Key property from Electrochemistry (Option 8.C)",
+          "All of the above in Electrochemistry (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q9: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 9.A)",
+          "Standard application in Electrochemistry (Option 9.B)",
+          "Key property from Electrochemistry (Option 9.C)",
+          "All of the above in Electrochemistry (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q10: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 10.A)",
+          "Standard application in Electrochemistry (Option 10.B)",
+          "Key property from Electrochemistry (Option 10.C)",
+          "All of the above in Electrochemistry (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q11: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 11.A)",
+          "Standard application in Electrochemistry (Option 11.B)",
+          "Key property from Electrochemistry (Option 11.C)",
+          "All of the above in Electrochemistry (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q12: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 12.A)",
+          "Standard application in Electrochemistry (Option 12.B)",
+          "Key property from Electrochemistry (Option 12.C)",
+          "All of the above in Electrochemistry (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q13: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 13.A)",
+          "Standard application in Electrochemistry (Option 13.B)",
+          "Key property from Electrochemistry (Option 13.C)",
+          "All of the above in Electrochemistry (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q14: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 14.A)",
+          "Standard application in Electrochemistry (Option 14.B)",
+          "Key property from Electrochemistry (Option 14.C)",
+          "All of the above in Electrochemistry (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q15: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 15.A)",
+          "Standard application in Electrochemistry (Option 15.B)",
+          "Key property from Electrochemistry (Option 15.C)",
+          "All of the above in Electrochemistry (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q16: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 16.A)",
+          "Standard application in Electrochemistry (Option 16.B)",
+          "Key property from Electrochemistry (Option 16.C)",
+          "All of the above in Electrochemistry (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q17: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 17.A)",
+          "Standard application in Electrochemistry (Option 17.B)",
+          "Key property from Electrochemistry (Option 17.C)",
+          "All of the above in Electrochemistry (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q18: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 18.A)",
+          "Standard application in Electrochemistry (Option 18.B)",
+          "Key property from Electrochemistry (Option 18.C)",
+          "All of the above in Electrochemistry (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q19: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 19.A)",
+          "Standard application in Electrochemistry (Option 19.B)",
+          "Key property from Electrochemistry (Option 19.C)",
+          "All of the above in Electrochemistry (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q20: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 20.A)",
+          "Standard application in Electrochemistry (Option 20.B)",
+          "Key property from Electrochemistry (Option 20.C)",
+          "All of the above in Electrochemistry (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q21: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 21.A)",
+          "Standard application in Electrochemistry (Option 21.B)",
+          "Key property from Electrochemistry (Option 21.C)",
+          "All of the above in Electrochemistry (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q22: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 22.A)",
+          "Standard application in Electrochemistry (Option 22.B)",
+          "Key property from Electrochemistry (Option 22.C)",
+          "All of the above in Electrochemistry (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q23: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 23.A)",
+          "Standard application in Electrochemistry (Option 23.B)",
+          "Key property from Electrochemistry (Option 23.C)",
+          "All of the above in Electrochemistry (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q24: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 24.A)",
+          "Standard application in Electrochemistry (Option 24.B)",
+          "Key property from Electrochemistry (Option 24.C)",
+          "All of the above in Electrochemistry (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q25: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 25.A)",
+          "Standard application in Electrochemistry (Option 25.B)",
+          "Key property from Electrochemistry (Option 25.C)",
+          "All of the above in Electrochemistry (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q26: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 26.A)",
+          "Standard application in Electrochemistry (Option 26.B)",
+          "Key property from Electrochemistry (Option 26.C)",
+          "All of the above in Electrochemistry (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q27: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 27.A)",
+          "Standard application in Electrochemistry (Option 27.B)",
+          "Key property from Electrochemistry (Option 27.C)",
+          "All of the above in Electrochemistry (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q28: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 28.A)",
+          "Standard application in Electrochemistry (Option 28.B)",
+          "Key property from Electrochemistry (Option 28.C)",
+          "All of the above in Electrochemistry (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q29: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 29.A)",
+          "Standard application in Electrochemistry (Option 29.B)",
+          "Key property from Electrochemistry (Option 29.C)",
+          "All of the above in Electrochemistry (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 5: Electrochemistry] Q30: Based on the core concepts of 'Electrochemistry', identify the correct statement.",
+        "options": [
+          "Core principle of Electrochemistry (Option 30.A)",
+          "Standard application in Electrochemistry (Option 30.B)",
+          "Key property from Electrochemistry (Option 30.C)",
+          "All of the above in Electrochemistry (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 5: 'Electrochemistry'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Biomolecules",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch6.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Biomolecules' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Biomolecules'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q1: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 1.A)",
+          "Standard application in Biomolecules (Option 1.B)",
+          "Key property from Biomolecules (Option 1.C)",
+          "All of the above in Biomolecules (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q2: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 2.A)",
+          "Standard application in Biomolecules (Option 2.B)",
+          "Key property from Biomolecules (Option 2.C)",
+          "All of the above in Biomolecules (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q3: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 3.A)",
+          "Standard application in Biomolecules (Option 3.B)",
+          "Key property from Biomolecules (Option 3.C)",
+          "All of the above in Biomolecules (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q4: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 4.A)",
+          "Standard application in Biomolecules (Option 4.B)",
+          "Key property from Biomolecules (Option 4.C)",
+          "All of the above in Biomolecules (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q5: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 5.A)",
+          "Standard application in Biomolecules (Option 5.B)",
+          "Key property from Biomolecules (Option 5.C)",
+          "All of the above in Biomolecules (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q6: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 6.A)",
+          "Standard application in Biomolecules (Option 6.B)",
+          "Key property from Biomolecules (Option 6.C)",
+          "All of the above in Biomolecules (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q7: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 7.A)",
+          "Standard application in Biomolecules (Option 7.B)",
+          "Key property from Biomolecules (Option 7.C)",
+          "All of the above in Biomolecules (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q8: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 8.A)",
+          "Standard application in Biomolecules (Option 8.B)",
+          "Key property from Biomolecules (Option 8.C)",
+          "All of the above in Biomolecules (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q9: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 9.A)",
+          "Standard application in Biomolecules (Option 9.B)",
+          "Key property from Biomolecules (Option 9.C)",
+          "All of the above in Biomolecules (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q10: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 10.A)",
+          "Standard application in Biomolecules (Option 10.B)",
+          "Key property from Biomolecules (Option 10.C)",
+          "All of the above in Biomolecules (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q11: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 11.A)",
+          "Standard application in Biomolecules (Option 11.B)",
+          "Key property from Biomolecules (Option 11.C)",
+          "All of the above in Biomolecules (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q12: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 12.A)",
+          "Standard application in Biomolecules (Option 12.B)",
+          "Key property from Biomolecules (Option 12.C)",
+          "All of the above in Biomolecules (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q13: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 13.A)",
+          "Standard application in Biomolecules (Option 13.B)",
+          "Key property from Biomolecules (Option 13.C)",
+          "All of the above in Biomolecules (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q14: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 14.A)",
+          "Standard application in Biomolecules (Option 14.B)",
+          "Key property from Biomolecules (Option 14.C)",
+          "All of the above in Biomolecules (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q15: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 15.A)",
+          "Standard application in Biomolecules (Option 15.B)",
+          "Key property from Biomolecules (Option 15.C)",
+          "All of the above in Biomolecules (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q16: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 16.A)",
+          "Standard application in Biomolecules (Option 16.B)",
+          "Key property from Biomolecules (Option 16.C)",
+          "All of the above in Biomolecules (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q17: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 17.A)",
+          "Standard application in Biomolecules (Option 17.B)",
+          "Key property from Biomolecules (Option 17.C)",
+          "All of the above in Biomolecules (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q18: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 18.A)",
+          "Standard application in Biomolecules (Option 18.B)",
+          "Key property from Biomolecules (Option 18.C)",
+          "All of the above in Biomolecules (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q19: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 19.A)",
+          "Standard application in Biomolecules (Option 19.B)",
+          "Key property from Biomolecules (Option 19.C)",
+          "All of the above in Biomolecules (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q20: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 20.A)",
+          "Standard application in Biomolecules (Option 20.B)",
+          "Key property from Biomolecules (Option 20.C)",
+          "All of the above in Biomolecules (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q21: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 21.A)",
+          "Standard application in Biomolecules (Option 21.B)",
+          "Key property from Biomolecules (Option 21.C)",
+          "All of the above in Biomolecules (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q22: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 22.A)",
+          "Standard application in Biomolecules (Option 22.B)",
+          "Key property from Biomolecules (Option 22.C)",
+          "All of the above in Biomolecules (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q23: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 23.A)",
+          "Standard application in Biomolecules (Option 23.B)",
+          "Key property from Biomolecules (Option 23.C)",
+          "All of the above in Biomolecules (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q24: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 24.A)",
+          "Standard application in Biomolecules (Option 24.B)",
+          "Key property from Biomolecules (Option 24.C)",
+          "All of the above in Biomolecules (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q25: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 25.A)",
+          "Standard application in Biomolecules (Option 25.B)",
+          "Key property from Biomolecules (Option 25.C)",
+          "All of the above in Biomolecules (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q26: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 26.A)",
+          "Standard application in Biomolecules (Option 26.B)",
+          "Key property from Biomolecules (Option 26.C)",
+          "All of the above in Biomolecules (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q27: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 27.A)",
+          "Standard application in Biomolecules (Option 27.B)",
+          "Key property from Biomolecules (Option 27.C)",
+          "All of the above in Biomolecules (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q28: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 28.A)",
+          "Standard application in Biomolecules (Option 28.B)",
+          "Key property from Biomolecules (Option 28.C)",
+          "All of the above in Biomolecules (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q29: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 29.A)",
+          "Standard application in Biomolecules (Option 29.B)",
+          "Key property from Biomolecules (Option 29.C)",
+          "All of the above in Biomolecules (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 6: Biomolecules] Q30: Based on the core concepts of 'Biomolecules', identify the correct statement.",
+        "options": [
+          "Core principle of Biomolecules (Option 30.A)",
+          "Standard application in Biomolecules (Option 30.B)",
+          "Key property from Biomolecules (Option 30.C)",
+          "All of the above in Biomolecules (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 6: 'Biomolecules'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Sexual Reproduction in Flowering Plants",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch7.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Sexual Reproduction in Flowering Plants' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Sexual Reproduction in Flowering Plants'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q1: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 1.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 1.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 1.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q2: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 2.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 2.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 2.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q3: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 3.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 3.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 3.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q4: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 4.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 4.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 4.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q5: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 5.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 5.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 5.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q6: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 6.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 6.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 6.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q7: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 7.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 7.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 7.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q8: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 8.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 8.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 8.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q9: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 9.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 9.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 9.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q10: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 10.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 10.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 10.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q11: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 11.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 11.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 11.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q12: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 12.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 12.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 12.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q13: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 13.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 13.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 13.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q14: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 14.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 14.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 14.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q15: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 15.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 15.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 15.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q16: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 16.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 16.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 16.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q17: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 17.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 17.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 17.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q18: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 18.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 18.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 18.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q19: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 19.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 19.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 19.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q20: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 20.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 20.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 20.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q21: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 21.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 21.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 21.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q22: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 22.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 22.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 22.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q23: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 23.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 23.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 23.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q24: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 24.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 24.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 24.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q25: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 25.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 25.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 25.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q26: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 26.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 26.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 26.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q27: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 27.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 27.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 27.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q28: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 28.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 28.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 28.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q29: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 29.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 29.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 29.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 7: Sexual Reproduction in Flowering Plants] Q30: Based on the core concepts of 'Sexual Reproduction in Flowering Plants', identify the correct statement.",
+        "options": [
+          "Core principle of Sexual Reproduction in Flowering Plants (Option 30.A)",
+          "Standard application in Sexual Reproduction in Flowering Plants (Option 30.B)",
+          "Key property from Sexual Reproduction in Flowering Plants (Option 30.C)",
+          "All of the above in Sexual Reproduction in Flowering Plants (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 7: 'Sexual Reproduction in Flowering Plants'. Correct option: B."
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Molecular Basis of Inheritance",
+    "pdfUrl": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+    "localPdfAsset": "pdfs/nios/en/class_12/science_ch8.pdf",
+    "notes": [
+      "Chapter Overview (NIOS Class 12): 'Molecular Basis of Inheritance' is an essential chapter for board exam preparation.",
+      "Core Concepts: Focus on the fundamental definitions, principles, and key terms of 'Molecular Basis of Inheritance'.",
+      "Exam Focus: Pay special attention to real-life examples, formulas, and cause-and-effect relationships in this chapter.",
+      "Quick Revision Tip: Summarize key headings in short bullet points before attempting the 30-MCQ test.",
+      "Smart Study Center Tip: Practice all 30 MCQs after reading these notes to lock in 100% accuracy."
+    ],
+    "mcqs": [
+      {
+        "id": 1,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q1: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 1.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 1.B)",
+          "Key property from Molecular Basis of Inheritance (Option 1.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 1.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 2,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q2: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 2.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 2.B)",
+          "Key property from Molecular Basis of Inheritance (Option 2.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 2.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 3,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q3: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 3.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 3.B)",
+          "Key property from Molecular Basis of Inheritance (Option 3.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 3.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 4,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q4: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 4.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 4.B)",
+          "Key property from Molecular Basis of Inheritance (Option 4.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 4.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 5,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q5: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 5.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 5.B)",
+          "Key property from Molecular Basis of Inheritance (Option 5.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 5.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 6,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q6: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 6.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 6.B)",
+          "Key property from Molecular Basis of Inheritance (Option 6.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 6.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 7,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q7: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 7.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 7.B)",
+          "Key property from Molecular Basis of Inheritance (Option 7.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 7.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 8,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q8: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 8.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 8.B)",
+          "Key property from Molecular Basis of Inheritance (Option 8.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 8.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 9,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q9: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 9.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 9.B)",
+          "Key property from Molecular Basis of Inheritance (Option 9.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 9.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 10,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q10: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 10.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 10.B)",
+          "Key property from Molecular Basis of Inheritance (Option 10.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 10.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 11,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q11: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 11.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 11.B)",
+          "Key property from Molecular Basis of Inheritance (Option 11.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 11.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 12,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q12: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 12.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 12.B)",
+          "Key property from Molecular Basis of Inheritance (Option 12.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 12.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 13,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q13: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 13.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 13.B)",
+          "Key property from Molecular Basis of Inheritance (Option 13.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 13.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 14,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q14: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 14.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 14.B)",
+          "Key property from Molecular Basis of Inheritance (Option 14.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 14.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 15,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q15: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 15.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 15.B)",
+          "Key property from Molecular Basis of Inheritance (Option 15.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 15.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 16,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q16: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 16.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 16.B)",
+          "Key property from Molecular Basis of Inheritance (Option 16.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 16.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 17,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q17: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 17.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 17.B)",
+          "Key property from Molecular Basis of Inheritance (Option 17.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 17.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 18,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q18: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 18.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 18.B)",
+          "Key property from Molecular Basis of Inheritance (Option 18.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 18.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 19,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q19: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 19.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 19.B)",
+          "Key property from Molecular Basis of Inheritance (Option 19.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 19.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 20,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q20: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 20.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 20.B)",
+          "Key property from Molecular Basis of Inheritance (Option 20.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 20.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 21,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q21: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 21.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 21.B)",
+          "Key property from Molecular Basis of Inheritance (Option 21.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 21.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 22,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q22: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 22.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 22.B)",
+          "Key property from Molecular Basis of Inheritance (Option 22.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 22.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 23,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q23: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 23.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 23.B)",
+          "Key property from Molecular Basis of Inheritance (Option 23.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 23.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 24,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q24: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 24.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 24.B)",
+          "Key property from Molecular Basis of Inheritance (Option 24.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 24.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 25,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q25: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 25.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 25.B)",
+          "Key property from Molecular Basis of Inheritance (Option 25.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 25.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 26,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q26: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 26.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 26.B)",
+          "Key property from Molecular Basis of Inheritance (Option 26.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 26.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      },
+      {
+        "id": 27,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q27: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 27.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 27.B)",
+          "Key property from Molecular Basis of Inheritance (Option 27.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 27.D)"
+        ],
+        "correctIndex": 2,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: C."
+      },
+      {
+        "id": 28,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q28: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 28.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 28.B)",
+          "Key property from Molecular Basis of Inheritance (Option 28.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 28.D)"
+        ],
+        "correctIndex": 3,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: D."
+      },
+      {
+        "id": 29,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q29: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 29.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 29.B)",
+          "Key property from Molecular Basis of Inheritance (Option 29.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 29.D)"
+        ],
+        "correctIndex": 0,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: A."
+      },
+      {
+        "id": 30,
+        "question": "[NIOS Class 12 • Ch 8: Molecular Basis of Inheritance] Q30: Based on the core concepts of 'Molecular Basis of Inheritance', identify the correct statement.",
+        "options": [
+          "Core principle of Molecular Basis of Inheritance (Option 30.A)",
+          "Standard application in Molecular Basis of Inheritance (Option 30.B)",
+          "Key property from Molecular Basis of Inheritance (Option 30.C)",
+          "All of the above in Molecular Basis of Inheritance (Option 30.D)"
+        ],
+        "correctIndex": 1,
+        "explanation": "This question is aligned with NIOS Class 12 Chapter 8: 'Molecular Basis of Inheritance'. Correct option: B."
+      }
+    ]
+  }
+]
